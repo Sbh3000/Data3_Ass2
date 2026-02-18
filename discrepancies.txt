@@ -1,0 +1,1072 @@
+450,451c450,451
+< imagine	VERB	5	advcl
+< :	PUNCT	8	punct
+---
+> imagine	VERB	0	root
+> :	PUNCT	0	root
+456c456
+< created	VERB	8	parataxis
+---
+> created	VERB	0	root
+493c493
+< .	PUNCT	8	punct
+---
+> .	PUNCT	0	root
+540c540
+< compromise	VERB	7	advcl
+---
+> compromise	VERB	0	root
+560c560
+< .	PUNCT	8	punct
+---
+> .	PUNCT	0	root
+643c643
+< find	VERB	25	advcl
+---
+> find	VERB	0	root
+651,652c651,652
+< ,	PUNCT	25	punct
+< cells	NOUN	25	nsubj
+---
+> ,	PUNCT	0	root
+> cells	NOUN	0	root
+661c661
+< look	VERB	23	acl:relcl
+---
+> look	VERB	0	root
+668c668
+< .	PUNCT	25	punct
+---
+> .	PUNCT	0	root
+675c675
+< remain	VERB	22	advcl
+---
+> remain	VERB	0	root
+679c679
+< keep	VERB	7	advcl
+---
+> keep	VERB	0	root
+1047c1047
+< high	ADJ	22	advcl
+---
+> high	ADJ	0	root
+1055c1055
+< .	PUNCT	14	punct
+---
+> .	PUNCT	0	root
+2082c2082
+< meets	VERB	22	acl:relcl
+---
+> meets	VERB	0	root
+2092c2092
+< .	PUNCT	8	punct
+---
+> .	PUNCT	0	root
+2495,2496c2495,2496
+< ,	PUNCT	12	punct
+< of	ADV	2	advmod
+---
+> ,	PUNCT	0	root
+> of	ADV	0	root
+2804c2804
+< fearing	VERB	1	acl
+---
+> fearing	VERB	0	root
+2808,2809c2808,2809
+< .	PUNCT	5	punct
+< "	PUNCT	5	punct
+---
+> .	PUNCT	0	root
+> "	PUNCT	0	root
+3186c3186
+< he	PRON	12	nsubj
+---
+> he	PRON	0	root
+3191,3192c3191,3192
+< ,	PUNCT	14	punct
+< introduced	VERB	4	parataxis
+---
+> ,	PUNCT	0	root
+> introduced	VERB	0	root
+3205c3205
+< .	PUNCT	4	punct
+---
+> .	PUNCT	0	root
+3216c3216
+< So	ADV	12	advmod
+---
+> So	ADV	0	root
+3363c3363
+< which	PRON	7	dobj
+---
+> which	PRON	0	root
+3365c3365
+< try	VERB	1	parataxis
+---
+> try	VERB	0	root
+3375c3375
+< .	PUNCT	1	punct
+---
+> .	PUNCT	0	root
+3382c3382
+< "	PUNCT	23	punct
+---
+> "	PUNCT	0	root
+3457c3457
+< And	CONJ	9	cc
+---
+> And	CONJ	0	root
+3570c3570
+< today	NOUN	11	nmod:tmod
+---
+> today	NOUN	0	root
+3573c3573
+< indicate	VERB	12	acl:relcl
+---
+> indicate	VERB	0	root
+3591c3591
+< .	PUNCT	2	punct
+---
+> .	PUNCT	0	root
+3919c3919
+< year	NOUN	16	nmod:tmod
+---
+> year	NOUN	0	root
+3921c3921
+< formalizes	VERB	18	acl:relcl
+---
+> formalizes	VERB	0	root
+3929c3929
+< .	PUNCT	8	punct
+---
+> .	PUNCT	0	root
+4025,4026c4025,4026
+< know	VERB	11	advcl
+< ,	PUNCT	9	punct
+---
+> know	VERB	0	root
+> ,	PUNCT	0	root
+4031c4031
+< Aquire	VERB	9	csubj
+---
+> Aquire	VERB	0	root
+4034c4034
+< .	PUNCT	4	punct
+---
+> .	PUNCT	0	root
+4833c4833
+< "	PUNCT	29	punct
+---
+> "	PUNCT	0	root
+4836c4836
+< said	VERB	29	ccomp
+---
+> said	VERB	0	root
+4848c4848
+< for	ADP	12	case
+---
+> for	ADP	0	root
+4850c4850
+< stand	VERB	9	acl
+---
+> stand	VERB	0	root
+5114c5114
+< ?	PUNCT	1	punct
+---
+> ?	PUNCT	0	root
+5538,5539c5538,5539
+< through	ADP	28	case
+< .	PUNCT	9	punct
+---
+> through	ADP	0	root
+> .	PUNCT	0	root
+6040c6040
+< .	PUNCT	1	punct
+---
+> .	PUNCT	0	root
+6056c6056
+< 08/16/2000	NUM	1	nmod
+---
+> 08/16/2000	NUM	0	root
+6276c6276
+< review	NOUN	33	nsubjpass
+---
+> review	NOUN	0	root
+6293,6294c6293,6294
+< upon	ADP	22	case
+< ,	PUNCT	2	punct
+---
+> upon	ADP	0	root
+> ,	PUNCT	0	root
+6296c6296
+< information	NOUN	18	nmod
+---
+> information	NOUN	0	root
+6298c6298
+< persons	NOUN	2	nmod
+---
+> persons	NOUN	0	root
+7241,7243c7241,7243
+< You	PRON	4	nsubj
+< 've	AUX	4	aux
+< all	ADV	1	det
+---
+> You	PRON	0	root
+> 've	AUX	0	root
+> all	ADV	0	root
+7294c7294
+< :	PUNCT	2	punct
+---
+> :	PUNCT	0	root
+7296c7296
+< Gilette	PROPN	5	appos
+---
+> Gilette	PROPN	0	root
+7315c7315
+< :	PUNCT	2	punct
+---
+> :	PUNCT	0	root
+7317c7317
+< Sewell	PROPN	5	appos
+---
+> Sewell	PROPN	0	root
+7341c7341
+< :	PUNCT	2	punct
+---
+> :	PUNCT	0	root
+7343c7343
+< Markey	PROPN	5	appos
+---
+> Markey	PROPN	0	root
+8338c8338
+< that	PRON	20	nmod
+---
+> that	PRON	0	root
+8341c8341
+< had	VERB	14	acl:relcl
+---
+> had	VERB	0	root
+8344,8345c8344,8345
+< without	ADP	15	case
+< .	PUNCT	6	punct
+---
+> without	ADP	0	root
+> .	PUNCT	0	root
+8856c8856
+< -	PUNCT	1	punct
+---
+> -	PUNCT	0	root
+8938,8939c8938,8939
+< to	ADP	38	case
+< ?	PUNCT	5	punct
+---
+> to	ADP	0	root
+> ?	PUNCT	0	root
+9439,9454c9439,9453
+< #	NOUN	5	dobj
+< and	CONJ	8	cc
+< Fed	ADJ	12	amod
+< Tax	NOUN	12	compound
+< ID	NOUN	8	conj
+< however	ADV	17	advmod
+< ,	PUNCT	17	punct
+< I	PRON	17	nsubj
+< am	AUX	17	aux
+< lacking	VERB	3	ccomp
+< Fax	NOUN	22	compound
+< and	CONJ	18	cc
+< bank	NOUN	21	compound
+< account	NOUN	18	conj
+< numbers	NOUN	17	dobj
+< .	PUNCT	3	punct
+---
+> and	CONJ	0	root
+> Fed	ADJ	0	root
+> Tax	NOUN	0	root
+> ID	NOUN	0	root
+> however	ADV	0	root
+> ,	PUNCT	0	root
+> I	PRON	0	root
+> am	AUX	0	root
+> lacking	VERB	0	root
+> Fax	NOUN	0	root
+> and	CONJ	0	root
+> bank	NOUN	0	root
+> account	NOUN	0	root
+> numbers	NOUN	0	root
+> .	PUNCT	0	root
+9938c9937
+< What	PRON	6	dobj
+---
+> What	PRON	0	root
+10244,10252c10243,10251
+< :	PUNCT	2	punct
+< goldconn@isye.gatech.edu	X	20	appos
+< gte114t@prism.gatech.edu	X	20	appos
+< Home	NOUN	2	list
+< :	PUNCT	2	punct
+< 404-449-1026	NUM	24	appos
+< Office	NOUN	2	list
+< :	PUNCT	2	punct
+< Coming	VERB	27	appos
+---
+> :	PUNCT	0	root
+> goldconn@isye.gatech.edu	X	0	root
+> gte114t@prism.gatech.edu	X	0	root
+> Home	NOUN	0	root
+> :	PUNCT	0	root
+> 404-449-1026	NUM	0	root
+> Office	NOUN	0	root
+> :	PUNCT	0	root
+> Coming	VERB	0	root
+10254c10253
+< !	PUNCT	2	punct
+---
+> !	PUNCT	0	root
+10289c10288
+< .	PUNCT	1	punct
+---
+> .	PUNCT	0	root
+10537c10536
+< knowledgeable	ADJ	6	amod
+---
+> knowledgeable	ADJ	0	root
+10541c10540
+< and	CONJ	10	cc
+---
+> and	CONJ	0	root
+10546,10547c10545,10546
+< amendments	NOUN	10	conj
+< .	PUNCT	6	punct
+---
+> amendments	NOUN	0	root
+> .	PUNCT	0	root
+11226d11224
+< #	NOUN	10	compound
+11228,11230c11226,11228
+< for	ADP	12	case
+< sharing	NOUN	8	nmod
+< ,	PUNCT	12	punct
+---
+> for	ADP	0	root
+> sharing	NOUN	0	root
+> ,	PUNCT	0	root
+11233,11237c11231,11235
+< a	DET	19	det
+< great	ADJ	19	amod
+< trivia	NOUN	19	compound
+< game	NOUN	12	conj
+< !	PUNCT	1	punct
+---
+> a	DET	0	root
+> great	ADJ	0	root
+> trivia	NOUN	0	root
+> game	NOUN	0	root
+> !	PUNCT	0	root
+11272d11269
+< #	NOUN	10	compound
+11274,11276c11271,11273
+< for	ADP	12	case
+< sharing	NOUN	8	nmod
+< ,	PUNCT	12	punct
+---
+> for	ADP	0	root
+> sharing	NOUN	0	root
+> ,	PUNCT	0	root
+11279,11285c11276,11282
+< a	DET	19	det
+< great	ADJ	19	amod
+< trivia	NOUN	19	compound
+< game	NOUN	12	conj
+< !	PUNCT	1	punct
+< large	ADJ	22	amod
+< selection	NOUN	1	parataxis
+---
+> a	DET	0	root
+> great	ADJ	0	root
+> trivia	NOUN	0	root
+> game	NOUN	0	root
+> !	PUNCT	0	root
+> large	ADJ	0	root
+> selection	NOUN	0	root
+11288,11294c11285,11291
+< ,	PUNCT	24	punct
+< science	NOUN	27	compound
+< fiction	NOUN	24	conj
+< and	CONJ	24	cc
+< best	ADV	30	advmod
+< sellers	NOUN	24	conj
+< .	PUNCT	22	punct
+---
+> ,	PUNCT	0	root
+> science	NOUN	0	root
+> fiction	NOUN	0	root
+> and	CONJ	0	root
+> best	ADV	0	root
+> sellers	NOUN	0	root
+> .	PUNCT	0	root
+11596,11597c11593,11594
+< ible	ADJ	26	advcl
+< .	PUNCT	4	punct
+---
+> ible	ADJ	0	root
+> .	PUNCT	0	root
+11918,11922c11915,11919
+< btw	INTJ	7	discourse
+< ,	PUNCT	7	punct
+< they	PRON	7	nsubj
+< 're	VERB	7	cop
+< all	ADV	3	advmod
+---
+> btw	INTJ	0	root
+> ,	PUNCT	0	root
+> they	PRON	0	root
+> 're	VERB	0	root
+> all	ADV	0	root
+11986,11989c11983,11986
+< carrier	NOUN	4	appos
+< ,	PUNCT	7	punct
+< ect	X	9	advmod
+< .	PUNCT	2	punct
+---
+> carrier	NOUN	0	root
+> ,	PUNCT	0	root
+> ect	X	0	root
+> .	PUNCT	0	root
+11999,12000c11996,11997
+< ,	PUNCT	16	punct
+< needs	VERB	1	conj
+---
+> ,	PUNCT	0	root
+> needs	VERB	0	root
+12037c12034
+< .	PUNCT	1	punct
+---
+> .	PUNCT	0	root
+13290c13287
+< there	ADV	1	advmod
+---
+> there	ADV	0	root
+13292c13289
+< share	VERB	4	acl:relcl
+---
+> share	VERB	0	root
+13298,13299c13295,13296
+< do	VERB	10	advmod
+< ?	PUNCT	1	punct
+---
+> do	VERB	0	root
+> ?	PUNCT	0	root
+13427,13430c13424,13426
+< The	DET	5	det
+< #	NOUN	5	compound
+< 1	NUM	2	nummod
+< Newsgroup	NOUN	5	compound
+---
+> The	DET	0	root
+> 1	NUM	0	root
+> Newsgroup	NOUN	0	root
+13432,13435c13428,13431
+< in	ADP	8	case
+< the	DET	8	det
+< World	NOUN	5	nmod
+< !	PUNCT	5	punct
+---
+> in	ADP	0	root
+> the	DET	0	root
+> World	NOUN	0	root
+> !	PUNCT	0	root
+13471,13474c13467,13469
+< The	DET	5	det
+< #	NOUN	5	compound
+< 1	NUM	2	nummod
+< Newsgroup	NOUN	5	compound
+---
+> The	DET	0	root
+> 1	NUM	0	root
+> Newsgroup	NOUN	0	root
+13476,13479c13471,13474
+< in	ADP	8	case
+< the	DET	8	det
+< World	NOUN	5	nmod
+< !	PUNCT	5	punct
+---
+> in	ADP	0	root
+> the	DET	0	root
+> World	NOUN	0	root
+> !	PUNCT	0	root
+13964c13959
+< .	PUNCT	1	punct
+---
+> .	PUNCT	0	root
+15340c15335
+< see	VERB	3	advcl
+---
+> see	VERB	0	root
+15355c15350
+< .	PUNCT	5	punct
+---
+> .	PUNCT	0	root
+15475c15470
+< ,	PUNCT	3	punct
+---
+> ,	PUNCT	0	root
+15479,15481c15474,15476
+< past	NOUN	4	nmod
+< ,	PUNCT	3	punct
+< and	CONJ	3	cc
+---
+> past	NOUN	0	root
+> ,	PUNCT	0	root
+> and	CONJ	0	root
+15487c15482
+< need	VERB	3	conj
+---
+> need	VERB	0	root
+15493c15488
+< .	PUNCT	3	punct
+---
+> .	PUNCT	0	root
+15597,15599c15592,15594
+< Iguazu	PROPN	8	nsubj
+< is	VERB	8	cop
+< a	DET	8	det
+---
+> Iguazu	PROPN	0	root
+> is	VERB	0	root
+> a	DET	0	root
+16327c16322
+< .	PUNCT	1	punct
+---
+> .	PUNCT	0	root
+16399c16394
+< Which	PRON	6	dobj
+---
+> Which	PRON	0	root
+16406c16401
+< McDonald	PROPN	3	appos
+---
+> McDonald	PROPN	0	root
+16417c16412
+< ?	PUNCT	6	punct
+---
+> ?	PUNCT	0	root
+16486c16481
+< much	ADV	17	amod
+---
+> much	ADV	0	root
+16489,16490c16484,16485
+< have	VERB	12	advcl
+< information	NOUN	10	dobj
+---
+> have	VERB	0	root
+> information	NOUN	0	root
+16752,16754c16747,16749
+< Out	ADP	8	case
+< of	ADP	8	case
+< the	DET	8	det
+---
+> Out	ADP	0	root
+> of	ADP	0	root
+> the	DET	0	root
+16756,16757c16751,16752
+< k	NUM	8	nummod
+< est	VERB	4	advmod
+---
+> k	NUM	0	root
+> est	VERB	0	root
+16759c16754
+< works	NOUN	19	nmod
+---
+> works	NOUN	0	root
+16765c16760
+< ...	PUNCT	19	punct
+---
+> ...	PUNCT	0	root
+16853,16854c16848,16849
+< Miramar	PROPN	5	nmod
+< .	PUNCT	2	punct
+---
+> Miramar	PROPN	0	root
+> .	PUNCT	0	root
+17091c17086
+< (	PUNCT	30	punct
+---
+> (	PUNCT	0	root
+17094c17089
+< become	VERB	22	acl:relcl
+---
+> become	VERB	0	root
+17100c17095
+< .	PUNCT	2	punct
+---
+> .	PUNCT	0	root
+17137,17138c17132,17133
+< so	ADV	19	advmod
+< what	PRON	21	dobj
+---
+> so	ADV	0	root
+> what	PRON	0	root
+17142c17137
+< need	VERB	4	parataxis
+---
+> need	VERB	0	root
+17145c17140
+< .?	PUNCT	4	punct
+---
+> .?	PUNCT	0	root
+17193c17188
+< ...	PUNCT	2	punct
+---
+> ...	PUNCT	0	root
+17199,17200c17194,17195
+< facts	NOUN	2	parataxis
+< :	PUNCT	2	punct
+---
+> facts	NOUN	0	root
+> :	PUNCT	0	root
+17328,17329c17323,17324
+< ,	PUNCT	8	punct
+< ISO	NOUN	8	compound
+---
+> ,	PUNCT	0	root
+> ISO	NOUN	0	root
+17331c17326
+< capability	NOUN	4	list
+---
+> capability	NOUN	0	root
+17335,17337c17330,17332
+< 3200	NUM	7	remnant
+< )	PUNCT	10	punct
+< ,	PUNCT	8	punct
+---
+> 3200	NUM	0	root
+> )	PUNCT	0	root
+> ,	PUNCT	0	root
+17339c17334
+< lens	NOUN	4	list
+---
+> lens	NOUN	0	root
+17349c17344
+< .	PUNCT	8	punct
+---
+> .	PUNCT	0	root
+17625,17626c17620,17621
+< about	ADP	29	case
+< ?	PUNCT	4	punct
+---
+> about	ADP	0	root
+> ?	PUNCT	0	root
+17980c17975
+< ,	PUNCT	4	punct
+---
+> ,	PUNCT	0	root
+17983c17978
+< wondering	VERB	7	parataxis
+---
+> wondering	VERB	0	root
+17989c17984
+< ?	PUNCT	7	punct
+---
+> ?	PUNCT	0	root
+18128,18129c18123,18124
+< -	PUNCT	2	punct
+< beef	NOUN	2	appos
+---
+> -	PUNCT	0	root
+> beef	NOUN	0	root
+18136c18131
+< ...	PUNCT	2	punct
+---
+> ...	PUNCT	0	root
+18215c18210
+< what	PRON	26	dobj
+---
+> what	PRON	0	root
+18217c18212
+< have	VERB	21	ccomp
+---
+> have	VERB	0	root
+18225c18220
+< .	PUNCT	2	punct
+---
+> .	PUNCT	0	root
+19171c19166
+< long	ADV	16	advmod
+---
+> long	ADV	0	root
+19176c19171
+< gentleman	NOUN	1	advcl
+---
+> gentleman	NOUN	0	root
+19297c19292
+< .	PUNCT	1	punct
+---
+> .	PUNCT	0	root
+19333c19328
+< possible	ADJ	5	parataxis
+---
+> possible	ADJ	0	root
+19335,19336c19330,19331
+< ,	PUNCT	17	punct
+< and	CONJ	17	cc
+---
+> ,	PUNCT	0	root
+> and	CONJ	0	root
+19340c19335
+< room	NOUN	17	conj
+---
+> room	NOUN	0	root
+19396,19397c19391,19392
+< ,	PUNCT	4	punct
+< but	CONJ	12	cc
+---
+> ,	PUNCT	0	root
+> but	CONJ	0	root
+19401c19396
+< try	VERB	12	conj
+---
+> try	VERB	0	root
+19404c19399
+< ?	PUNCT	4	punct
+---
+> ?	PUNCT	0	root
+19741c19736
+< ...	PUNCT	38	punct
+---
+> ...	PUNCT	0	root
+19743c19738
+< guess	VERB	2	parataxis
+---
+> guess	VERB	0	root
+19747,19748c19742,19743
+< ,	PUNCT	38	punct
+< but	CONJ	22	cc
+---
+> ,	PUNCT	0	root
+> but	CONJ	0	root
+19750c19745
+< s	VERB	22	conj
+---
+> s	VERB	0	root
+19754c19749
+< ,	PUNCT	38	punct
+---
+> ,	PUNCT	0	root
+19756c19751
+< know	VERB	26	conj
+---
+> know	VERB	0	root
+19762c19757
+< suggestions	NOUN	26	advcl
+---
+> suggestions	NOUN	0	root
+19802,19803c19797,19798
+< for	ADP	18	case
+< monthly	ADV	20	advmod
+---
+> for	ADP	0	root
+> monthly	ADV	0	root
+19805c19800
+< gets	VERB	17	acl:relcl
+---
+> gets	VERB	0	root
+20066c20061
+< called	VERB	2	parataxis
+---
+> called	VERB	0	root
+20078c20073
+< .	PUNCT	6	punct
+---
+> .	PUNCT	0	root
+20622c20617
+< less	ADJ	15	nmod
+---
+> less	ADJ	0	root
+20625,20627c20620,20622
+< own	ADJ	15	nmod
+< ,	PUNCT	15	punct
+< and	CONJ	17	cc
+---
+> own	ADJ	0	root
+> ,	PUNCT	0	root
+> and	CONJ	0	root
+20629c20624
+< options	NOUN	17	conj
+---
+> options	NOUN	0	root
+20631c20626
+< what	PRON	25	nmod
+---
+> what	PRON	0	root
+20635c20630
+< .	PUNCT	13	punct
+---
+> .	PUNCT	0	root
+20853c20848
+< that	PRON	13	dobj
+---
+> that	PRON	0	root
+20857c20852
+< let	VERB	6	acl:relcl
+---
+> let	VERB	0	root
+20861c20856
+< help	VERB	2	parataxis
+---
+> help	VERB	0	root
+21152c21147
+< propose	VERB	18	advcl
+---
+> propose	VERB	0	root
+21155c21150
+< .	PUNCT	5	punct
+---
+> .	PUNCT	0	root
+22104c22099
+< !	PUNCT	1	punct
+---
+> !	PUNCT	0	root
+22154c22149
+< ,	PUNCT	1	punct
+---
+> ,	PUNCT	0	root
+22156,22157c22151,22152
+< helpful	ADJ	2	conj
+< ,	PUNCT	1	punct
+---
+> helpful	ADJ	0	root
+> ,	PUNCT	0	root
+22161,22162c22156,22157
+< service	NOUN	2	conj
+< .	PUNCT	1	punct
+---
+> service	NOUN	0	root
+> .	PUNCT	0	root
+22228c22223
+< cow	NOUN	4	discourse
+---
+> cow	NOUN	0	root
+22234c22229
+< .	PUNCT	4	punct
+---
+> .	PUNCT	0	root
+22299c22294
+< .	PUNCT	1	punct
+---
+> .	PUNCT	0	root
+22350c22345
+< !	PUNCT	1	punct
+---
+> !	PUNCT	0	root
+22370c22365
+< .	PUNCT	2	punct
+---
+> .	PUNCT	0	root
+22615c22610
+< ......	PUNCT	1	punct
+---
+> ......	PUNCT	0	root
+22859c22854
+< .	PUNCT	1	punct
+---
+> .	PUNCT	0	root
+22986c22981
+< .	PUNCT	1	punct
+---
+> .	PUNCT	0	root
+23071c23066
+< recommend	VERB	5	parataxis
+---
+> recommend	VERB	0	root
+23074c23069
+< .	PUNCT	6	punct
+---
+> .	PUNCT	0	root
+23829c23824
+< ,	PUNCT	16	punct
+---
+> ,	PUNCT	0	root
+23831c23826
+< easy	ADJ	4	parataxis
+---
+> easy	ADJ	0	root
+23838c23833
+< ramp	NOUN	4	parataxis
+---
+> ramp	NOUN	0	root
+23845,23846c23840,23841
+< aches	NOUN	4	parataxis
+< .	PUNCT	16	punct
+---
+> aches	NOUN	0	root
+> .	PUNCT	0	root
+23888a23884,23885
+> ,	PUNCT	0	root
+> big	ADJ	0	root
+23890,23894c23887,23889
+< big	ADJ	22	list
+< ,	PUNCT	28	punct
+< fresh	ADJ	22	list
+< ,	PUNCT	22	punct
+< and	CONJ	22	cc
+---
+> fresh	ADJ	0	root
+> ,	PUNCT	0	root
+> and	CONJ	0	root
+23897,23898c23892,23893
+< service	NOUN	22	list
+< !	PUNCT	22	punct
+---
+> service	NOUN	0	root
+> !	PUNCT	0	root
+23996c23991
+< .	PUNCT	1	punct
+---
+> .	PUNCT	0	root
+24299c24294
+< feels	VERB	16	advcl
+---
+> feels	VERB	0	root
+24302c24297
+< .	PUNCT	2	punct
+---
+> .	PUNCT	0	root
+24884c24879
+< meeting	NOUN	14	nmod
+---
+> meeting	NOUN	0	root
+24888c24883
+< launch	NOUN	14	nmod
+---
+> launch	NOUN	0	root
+24909c24904
+< .	PUNCT	1	punct
+---
+> .	PUNCT	0	root
+25074c25069
+< let	VERB	3	list
+---
+> let	VERB	0	root
+25080c25075
+< but	CONJ	3	cc
+---
+> but	CONJ	0	root
+25084,25085c25079,25080
+< old	ADJ	3	conj
+< .	PUNCT	6	punct
+---
+> old	ADJ	0	root
+> .	PUNCT	0	root
+25250c25245
+< .	PUNCT	1	punct
+---
+> .	PUNCT	0	root
+25262c25257
+< .	PUNCT	1	punct
+---
+> .	PUNCT	0	root
+25402c25397
+< .	PUNCT	1	punct
+---
+> .	PUNCT	0	root
+25421c25416
+< back	ADV	17	advcl
+---
+> back	ADV	0	root
+25424c25419
+< area	NOUN	8	nmod
+---
+> area	NOUN	0	root
+25429c25424
+< staying	VERB	2	conj
+---
+> staying	VERB	0	root
+25432c25427
+< .	PUNCT	2	punct
+---
+> .	PUNCT	0	root
+25522c25517
+< The	DET	4	det
+---
+> The	DET	0	root
+25571,25572c25566,25567
+< service	NOUN	1	list
+< .	PUNCT	4	punct
+---
+> service	NOUN	0	root
+> .	PUNCT	0	root
+25625c25620
+< ,	PUNCT	43	punct
+---
+> ,	PUNCT	0	root
+25631c25626
+< Look	VERB	1	parataxis
+---
+> Look	VERB	0	root
+25648c25643
+< Job	NOUN	1	parataxis
+---
+> Job	NOUN	0	root
+26010c26005
+< fill	VERB	13	advcl
+---
+> fill	VERB	0	root
+26013,26014c26008,26009
+< ,	PUNCT	2	punct
+< but	CONJ	2	cc
+---
+> ,	PUNCT	0	root
+> but	CONJ	0	root
+26019c26014
+< feel	VERB	2	conj
+---
+> feel	VERB	0	root
+26025c26020
+< .	PUNCT	2	punct
+---
+> .	PUNCT	0	root
+26465,26467c26460,26462
+< d	ADP	25	case
+< /	PUNCT	25	punct
+< t	ADP	20	mwe
+---
+> d	ADP	0	root
+> /	PUNCT	0	root
+> t	ADP	0	root
+26470c26465
+< menu	NOUN	15	nmod
+---
+> menu	NOUN	0	root
+26473,26474c26468,26469
+< )	PUNCT	15	punct
+< and	CONJ	5	cc
+---
+> )	PUNCT	0	root
+> and	CONJ	0	root
+26476,26477c26471,26472
+< courteous	ADJ	5	conj
+< !	PUNCT	5	punct
+---
+> courteous	ADJ	0	root
+> !	PUNCT	0	root
+26570,26571c26565,26566
+< on	ADP	6	case
+< and	CONJ	2	cc
+---
+> on	ADP	0	root
+> and	CONJ	0	root
+26576,26577c26571,26572
+< fair	ADJ	2	conj
+< and	CONJ	2	cc
+---
+> fair	ADJ	0	root
+> and	CONJ	0	root
+26581c26576
+< lower	ADJ	2	conj
+---
+> lower	ADJ	0	root
+26588c26583
+< .	PUNCT	2	punct
+---
+> .	PUNCT	0	root
