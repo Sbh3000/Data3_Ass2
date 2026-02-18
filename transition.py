@@ -30,12 +30,6 @@ def print_tree(root, arcs, words, indent):
 def transition(trans, stack, buffer, arcs):
     """
     Applies the transition action to the current configuration.
-    
-    Args:
-        trans: A tuple (action, label). e.g., (SH, "_") or (LA, "det")
-        stack: List of token indices currently on the stack (stack[0] is TOP)
-        buffer: List of token indices currently in the buffer (buffer[0] is NEXT)
-        arcs: List of dependency triples (head, dependent, label)
     """
     action = trans[0]
     label = trans[1]
@@ -46,8 +40,6 @@ def transition(trans, stack, buffer, arcs):
             stack.insert(0, buffer.pop(0))
 
     # LEFT-ARC
-    # Link: Buffer[0] (Head) -> Stack[0] (Dependent)
-    # Precondition: Stack not empty, Stack Top != Root
     elif action == LA:
         if stack and buffer and stack[0] != 0:
             head = buffer[0]
@@ -56,8 +48,6 @@ def transition(trans, stack, buffer, arcs):
             stack.pop(0)
 
     # RIGHT-ARC
-    # Link: Stack[0] (Head) -> Buffer[0] (Dependent)
-    # Precondition: Stack not empty, Buffer not empty
     elif action == RA:
         if stack and buffer:
             head = stack[0]
@@ -66,7 +56,6 @@ def transition(trans, stack, buffer, arcs):
             stack.insert(0, buffer.pop(0))
 
     # REDUCE
-    # Precondition: Stack not empty
     elif action == RE:
         if stack:
             stack.pop(0)
@@ -75,30 +64,16 @@ def transition(trans, stack, buffer, arcs):
 
 def parse():
     # Example sentence: "root the cat is on the mat today"
-    # Note: 0 is root, 1 is 'the', 2 is 'cat', etc.
     words = "root the cat sits on the mat today".split()
     
-    # Initialize Configuration
     stack = [0]
     buffer = [x for x in range(1, len(words))]
     arcs = []
 
-    # Sequence of transitions provided in the assignment description
-    # Note: I corrected the sentence 'is' -> 'sits' to match the assignment description 
-    # so the indices align correctly with the example transitions.
     transitions = [
-        (SH, "_"), 
-        (LA, "det"), 
-        (SH, "_"), 
-        (LA, "nsubj"), 
-        (SH, "_"), 
-        (SH, "_"), 
-        (SH, "_"), 
-        (LA, "det"), 
-        (LA, "case"), 
-        (RA, "nmod"), 
-        (RE, "_"), 
-        (RA, "nmod")
+        (SH, "_"), (LA, "det"), (SH, "_"), (LA, "nsubj"), (SH, "_"), 
+        (SH, "_"), (SH, "_"), (LA, "det"), (LA, "case"), 
+        (RA, "nmod"), (RE, "_"), (RA, "nmod")
     ]
 
     for trans in transitions:
